@@ -1,0 +1,6 @@
+{
+  "name": "IUB CGPA Calculator",
+  "description": "Single-page GPA, CGPA, retake, and target CGPA planner for Independent University, Bangladesh (IUB) students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

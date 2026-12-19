@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IUB CGPA Calculator — Independent University, Bangladesh</title>
+    <meta
+      name="description"
+      content="Calculate your semester GPA, cumulative CGPA, retakes, and target CGPA using the official Independent University, Bangladesh (IUB) grading system."
+    />
+    <meta property="og:title" content="IUB CGPA Calculator" />
+    <meta
+      property="og:description"
+      content="Based on the official IUB grading system. Supports letter grades, marks conversion, multiple semesters, retakes, and target CGPA planning."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('iub_cgpa_theme_v1');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F8FC] text-slate-900 dark:bg-[#070D1D] dark:text-slate-100 antialiased selection:bg-[#0B1F5C]/15 selection:text-[#0B1F5C] dark:selection:bg-blue-500/30 dark:selection:text-blue-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
